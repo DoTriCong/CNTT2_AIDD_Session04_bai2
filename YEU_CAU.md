@@ -1,7 +1,7 @@
 # Yêu cầu cho lệnh `undone`
 
 Họ tên: Đỗ Trí Công
-Lớp: CNTT2
+Lớp:  HN-KS24-CNTT2
 
 Trong thư mục này còn có: `todo.js` (app hiện tại, chạy thử để biết app in ra gì), `VI_DU_KHUNG_TOT.md` (một khung tốt cho lệnh khác) và `kiem_khung.js` (công cụ kiểm hình thức khung).
 
